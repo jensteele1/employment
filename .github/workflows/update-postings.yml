@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# update-postings.yml
+#
+# Runs the Python pipeline on GitHub's free servers every Monday, then
+# commits the new snapshot and refreshed monthly files back to the repo.
+#
+# Stata is NOT run here (it needs a licence). Once a month you pull the
+# repo, run analysis/01_monthly_trends.do locally, and push the new charts
+# in docs/. GitHub Pages then republishes the dashboard automatically.
+#
+# You can also start a run by hand: repo > Actions > "Update job postings"
+# > "Run workflow".
+# ---------------------------------------------------------------------------
+name: Update job postings
+
+on:
+  schedule:
+    - cron: "17 11 * * 1"      # Mondays 11:17 UTC (about 6 AM U.S. Eastern)
+  workflow_dispatch: {}         # adds a "Run workflow" button
+
+permissions:
+  contents: write               # lets the job commit data back to the repo
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Take this week's snapshot
+        run: python src/fetch_postings.py
+
+      - name: Rebuild monthly files
+        run: python src/build_monthly.py
+
+      - name: Commit new data (if anything changed)
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Weekly job postings snapshot $(date -u +%F)"
+          git push

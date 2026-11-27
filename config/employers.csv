@@ -1,0 +1,40 @@
+naics2,sector,employer,ats,slug,notes
+51,Information,The New York Times,greenhouse,thenewyorktimes,
+51,Information,Reddit,greenhouse,reddit,
+51,Information,Spotify,lever,spotify,Many non-US roles; US filter matters
+51,Information,Notion,ashby,notion,
+52,Finance and Insurance,Robinhood,greenhouse,robinhood,
+52,Finance and Insurance,Chime,greenhouse,chime,
+52,Finance and Insurance,Wealthfront,lever,wealthfront,
+52,Finance and Insurance,Ramp,ashby,ramp,
+52,Finance and Insurance,Oscar Health,greenhouse,oscar,Health insurer (NAICS 524)
+54,"Professional, Scientific, and Technical Services",Datadog,greenhouse,datadog,
+54,"Professional, Scientific, and Technical Services",Palantir,lever,palantir,
+54,"Professional, Scientific, and Technical Services",Harvey,ashby,harvey,
+54,"Professional, Scientific, and Technical Services",Scale AI,greenhouse,scaleai,
+62,Health Care and Social Assistance,Talkiatry,ashby,talkiatry,Outpatient psychiatry practice
+62,Health Care and Social Assistance,Headway,ashby,headway,
+62,Health Care and Social Assistance,Zocdoc,greenhouse,zocdoc,
+62,Health Care and Social Assistance,Everlywell,lever,everlywell,
+62,Health Care and Social Assistance,Talkspace,greenhouse,talkspace,
+44,Retail Trade,Glossier,greenhouse,glossier,
+44,Retail Trade,Everlane,greenhouse,everlane,
+44,Retail Trade,Harry's,greenhouse,harrys,
+44,Retail Trade,Gopuff,lever,gopuff,
+31,Manufacturing,Anduril,greenhouse,andurilindustries,Very large board; dominates sector counts
+31,Manufacturing,Formlabs,greenhouse,formlabs,
+31,Manufacturing,Axon,greenhouse,axon,
+31,Manufacturing,Form Energy,ashby,formenergy,
+31,Manufacturing,Skydio,ashby,skydio,
+48,Transportation and Warehousing,Flexport,greenhouse,flexport,
+48,Transportation and Warehousing,Lyft,greenhouse,lyft,
+48,Transportation and Warehousing,DoorDash,greenhouse,doordashusa,
+48,Transportation and Warehousing,Zoox,lever,zoox,
+72,Accommodation and Food Services,sweetgreen,greenhouse,sweetgreen,Store-level hourly roles; rare on these ATSs
+72,Accommodation and Food Services,Airbnb,greenhouse,airbnb,
+61,Educational Services,Duolingo,greenhouse,duolingo,
+61,Educational Services,Coursera,greenhouse,coursera,
+61,Educational Services,Khan Academy,greenhouse,khanacademy,
+61,Educational Services,Handshake,ashby,handshake,
+22,Utilities and Energy,Arcadia,lever,arcadia,Energy data and services
+22,Utilities and Energy,Helion,ashby,helion,Fusion power developer

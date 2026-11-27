@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Stata working files (the CSVs are the shared record)
+data/monthly/*.dta
+*.smcl
+*.log

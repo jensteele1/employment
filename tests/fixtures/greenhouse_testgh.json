@@ -1,0 +1,9 @@
+{"jobs":[
+ {"id":101,"title":"Assistant Coach","location":{"name":"Raleigh, NC"},"absolute_url":"https://example.com/101","first_published":"2026-10-28T13:54:55-05:00","updated_at":"2026-11-03T13:54:55-05:00",
+  "content":"&lt;p&gt;Lead the team. Strong customer service and leadership. ServSafe certification preferred. Spanish a plus.&lt;/p&gt;",
+  "departments":[{"id":1,"name":"Restaurants"}],"offices":[{"id":2,"name":"Raleigh","location":"Raleigh, North Carolina, United States"}]},
+ {"id":102,"title":"Data Analyst","location":{"name":"London, UK"},"absolute_url":"https://example.com/102","first_published":"2026-11-02T10:00:00-05:00",
+  "content":"&lt;p&gt;SQL and Python.&lt;/p&gt;","departments":[],"offices":[{"id":3,"name":"London","location":"London, United Kingdom"}]},
+ {"id":103,"title":"Senior Data Scientist","location":{"name":"Remote - US"},"absolute_url":"https://example.com/103","first_published":"2026-11-05T10:00:00-05:00",
+  "content":"&lt;ul&gt;&lt;li&gt;Python, SQL, and R&lt;/li&gt;&lt;li&gt;Experience with LLMs and machine learning&lt;/li&gt;&lt;li&gt;Tableau&lt;/li&gt;&lt;/ul&gt;","departments":[{"id":4,"name":"Data"}],"offices":[]}
+],"meta":{"total":3}}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U.S. Job Postings Tracker</title>
+<style>
+  :root { --bg:#fff; --fg:#1b1b1b; --muted:#5f6368; --line:#e3e3e3; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --fg:#eee; --muted:#aaa; --line:#333; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { margin:0 0 4px; font-size:1.8rem; }
+  .sub { color:var(--muted); margin:0 0 28px; }
+  figure { margin:0 0 36px; border-top:1px solid var(--line); padding-top:16px; }
+  figure img { width:100%; height:auto; background:#fff; }
+  figcaption { color:var(--muted); font-size:.9rem; margin-top:6px; }
+  ul { padding-left:1.2em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>U.S. Job Postings Tracker</h1>
+  <p class="sub">Monthly open postings and skill demand from a sector-stratified sample of U.S. employers'
+     public job boards. Updated weekly; charts refreshed monthly.</p>
+
+  <figure>
+    <img src="img/index_by_sector.png" alt="Open postings index by sector">
+    <figcaption>Open postings by sector, constant employer panel, first month = 100.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/top_skills_latest.png" alt="Top 15 skills mentioned in postings">
+    <figcaption>Share of postings mentioning each skill in the latest month.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/selected_skills_trend.png" alt="Selected skills over time">
+    <figcaption>Selected skills over time.</figcaption>
+  </figure>
+
+  <h2>Data</h2>
+  <ul>
+    <li><a href="data/sector_month.csv">sector_month.csv</a>: open and new postings by sector and month</li>
+    <li><a href="data/skills_month.csv">skills_month.csv</a>: share of postings mentioning each skill, by month</li>
+    <li><a href="data/skills_by_sector_latest.csv">skills_by_sector_latest.csv</a>: selected skills by sector</li>
+  </ul>
+  <h2>Method, briefly</h2>
+  <p>Postings come from the public Greenhouse, Lever and Ashby job-board APIs for a fixed list of employers
+     (see <code>config/employers.csv</code>). Skills are keyword matches defined in <code>config/skills.csv</code>.
+     This sample over-represents tech-forward and venture-backed firms and is not a census of U.S. job postings;
+     compare levels against BLS JOLTS and the Indeed Hiring Lab index.</p>
+</main>
+</body>
+</html>

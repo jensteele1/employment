@@ -1,0 +1,7 @@
+{"apiVersion":"1","jobs":[
+ {"id":"zzz-1","title":"Psychiatric Nurse Practitioner","department":"Clinical","team":"Providers","location":"Remote","isListed":true,"isRemote":true,"workplaceType":"Remote",
+  "publishedAt":"2026-09-15T15:33:48.103+00:00","address":{"postalAddress":{"addressCountry":"United States"}},"secondaryLocations":[],"jobUrl":"https://example.com/zzz-1",
+  "descriptionPlain":"Board-certified PMHNP. Experience with an EHR and HIPAA. Bilingual preferred.",
+  "compensation":{"summaryComponents":[{"compensationType":"Salary","interval":"1 YEAR","currencyCode":"USD","minValue":150000,"maxValue":190000}]}},
+ {"id":"zzz-2","title":"Hidden Role","location":"Remote","isListed":false,"isRemote":true,"publishedAt":"2026-11-01T00:00:00+00:00","address":{"postalAddress":{"addressCountry":"United States"}},"descriptionPlain":"x"}
+]}
