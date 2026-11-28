@@ -20,12 +20,13 @@ salesforce_crm,business,\bsalesforce\b|\bcrm\b|\bhubspot\b,0
 project_management,business,project management|\bpmp\b|program management,0
 agile,business,\bagile\b|\bscrum\b|\bjira\b,0
 accounting,business,\bgaap\b|\bcpa\b|accounts (payable|receivable)|\bquickbooks\b,0
-sales,business,\bquota\b|business development|\bpipeline generation\b|\bsales\b,0
+sales,business,\bquota\b|business development|pipeline generation|sales experience|\baccount executive\b|closing deals|\bb2b sales\b|\b(sdr|bdr)\b|sales cycle|prospecting,0
 customer_service,service,customer service|customer support|guest experience,0
 communication,soft,communication skills|written and verbal|verbal and written,0
 leadership,soft,\bleadership\b|people management|\bmanage a team\b,0
 bilingual_spanish,soft,\bbilingual\b|\bspanish\b,0
-cybersecurity,technical,\bcybersecurity\b|information security|\bsecurity clearance\b|\bsoc ?2\b,0
+cybersecurity,technical,\bcyber ?security\b|information security|\binfosec\b|security engineer|penetration test|\bsiem\b|threat detection|incident response|\bsoc ?2\b|\bnist\b,0
+security_clearance,technical,security clearance|\bclearance\b|\bts/sci\b|\bsecret clearance\b,0
 cad_engineering,technical,\bcad\b|solidworks|autocad|\bgd&t\b,0
 lean_six_sigma,technical,six sigma|\blean manufacturing\b|\bkaizen\b,0
 clinical_license,health,\b(RN|LPN|NP|LCSW|LPC|LMFT|PMHNP)\b|[Rr]egistered [Nn]urse|[Bb]oard[- ][Cc]ertified|[Ll]icensed [Cc]linical,1

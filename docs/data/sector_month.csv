@@ -1,0 +1,11 @@
+naics2,mdate,sector_short,index_open,open_postings,new_postings,W_s,index_all
+22,2026m11,Energy,100,78,15,.1,100
+31,2026m11,Manufacturing,100.0000019073486,3433,804,.1,100
+44,2026m11,Retail,100,766,15,.1,100
+48,2026m11,Transport/Wareh.,100,800,174,.1,100
+51,2026m11,Information,100,365,98,.1,100
+52,2026m11,Finance/Insurance,100,587,214,.1,100
+54,2026m11,Prof./Technical,100,846,149,.1,100
+61,2026m11,Education,100,112,37,.1,100
+62,2026m11,Health care,100,342,73,.1,100
+72,2026m11,Food/Lodging,100,167,61,.1,100
