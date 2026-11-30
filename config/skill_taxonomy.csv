@@ -1,0 +1,107 @@
+skill,onet_gwa,family,onet_hot_tech,pattern,case_sensitive
+python,4.A.3.b.1,Coding,Python,\bpython\b,0
+r_lang,4.A.3.b.1,Coding,R,"\bR\b(?! ?&)(?=[ ,/)]|$)",1
+java,4.A.3.b.1,Coding,Oracle Java;Oracle Java 2 Platform Enterprise Edition J2EE,\bjava\b(?!\s*script)|\bj2ee\b,0
+javascript,4.A.3.b.1,Coding,JavaScript;TypeScript;Node.js;jQuery;AJAX,\bjavascript\b|\btypescript\b|\bnode\.?js\b|\bjquery\b|\bajax\b,0
+cpp,4.A.3.b.1,Coding,C++,(?<!\w)C\+\+,0
+c_lang,4.A.3.b.1,Coding,C,"\bC\s*/\s*C\+\+|\bC (?:programming|language)\b|(?<![\w.-])C(?=,\s*(?:C\+\+|Python|Java|Rust|Go)\b)|(?<=, )C(?=,| and | or )",1
+csharp_dotnet,4.A.3.b.1,Coding,C#;Microsoft .NET Framework;Microsoft ASP.NET;Microsoft Active Server Pages ASP,(?<!\w)C#(?!\w)|(?<!\w)\.NET\b|\bASP\.NET\b,0
+go_lang,4.A.3.b.1,Coding,Go,"\bGolang\b|\bGo (?:programming|language)\b|(?<=[,/] )Go\b(?=[,/ )])|(?<=[,/])Go\b",1
+ruby,4.A.3.b.1,Coding,Ruby,\bruby\b,0
+perl_php,4.A.3.b.1,Coding,Perl;PHP,"\bperl\b|\bPHP\b(?=[ ,/]+(?:and |or )?(?:Laravel|MySQL|JavaScript|Python|Ruby|Java))|\blaravel\b",0
+scala,4.A.3.b.1,Coding,Scala,\bscala\b,0
+swift,4.A.3.b.1,Coding,Swift,\bSwift(?:UI)?\b,1
+vba,4.A.3.b.1,Coding,Microsoft Visual Basic;Microsoft Visual Basic for Applications VBA,\bvba\b|\bvisual basic\b,0
+web_markup,4.A.3.b.1,Coding,Hypertext markup language HTML;Cascading style sheets CSS;Extensible markup language XML;JavaScript Object Notation JSON,\bhtml5?\b|\bcss3?\b|\bxml\b|\bjson\b,0
+react,4.A.3.b.1,Coding,React,\bReact(?:\.js|JS| Native)?\b(?! to\b),1
+web_frameworks,4.A.3.b.1,Coding,Google Angular;Vue.js;Django;Spring Framework;Spring Boot;Hibernate ORM;Bootstrap,\bangular(?:js)?\b|\bvue(?:\.js)?\b|\bdjango\b|\bspring (?:boot|framework)\b|\bhibernate\b,0
+graphql,4.A.3.b.1,Coding,GraphQL,\bgraphql\b,0
+shell_scripting,4.A.3.b.1,Coding,Shell script;Bash;UNIX Shell;Microsoft PowerShell,\bbash\b|shell script|\bpowershell\b|\bzsh\b,0
+linux_unix,4.A.3.b.1,Coding,Linux;UNIX;Red Hat Enterprise Linux,\blinux\b|\bunix\b|\brhel\b,0
+windows_server,4.A.3.b.1,Coding,Microsoft Windows Server;Microsoft Active Directory,windows server|active directory,0
+version_control,4.A.3.b.1,Coding,Git;GitHub;GitLab;Atlassian Bitbucket;Apache Subversion SVN,\bgit\b|\bgithub\b|\bgitlab\b|\bbitbucket\b|\bsubversion\b|\bsvn\b,0
+ci_cd_testing,4.A.3.b.1,Coding,Jenkins CI;Apache Maven;Selenium;JUnit,\bjenkins\b|\bmaven\b|\bci/cd\b|continuous integration|\bselenium\b|\bjunit\b|\bpytest\b,0
+infra_as_code,4.A.3.b.1,Coding,Ansible software;Puppet;Chef;IBM Terraform,"\bansible\b|\bterraform\b|(?<=[,/] )(?:Chef|Puppet)\b|\bPuppet\b(?=[,/ ]+(?:Ansible|Chef|Terraform))",0
+kubernetes_docker,4.A.3.b.1,Coding,Kubernetes;Docker;Red Hat OpenShift,\bkubernetes\b|\bdocker\b|\bk8s\b|\bopenshift\b,0
+cloud_aws,4.A.3.b.1,Coding,Amazon Web Services AWS software;Amazon Elastic Compute Cloud EC2;Amazon Web Services AWS CloudFormation;Amazon DynamoDB,\baws\b|amazon web services|\bec2\b|cloudformation|\bdynamodb\b,0
+cloud_azure,4.A.3.b.1,Coding,Microsoft Azure software,\bazure\b,0
+cloud_gcp,4.A.3.b.1,Coding,,\bgcp\b|google cloud,0
+data_pipelines,4.A.3.b.1,Coding,Apache Kafka;Apache Airflow;Apache Hadoop;Apache Hive;Apache Spark,\bKafka\b|\bAirflow\b|\bHadoop\b|\bHive(?:QL)?\b|\b(?:Apache |Py)?Spark\b|\bPySpark\b|\bDatabricks\b,1
+observability,4.A.3.b.1,Coding,Splunk Enterprise;Grafana Labs Grafana Cloud;Prometheus,\bsplunk\b|\bgrafana\b|\bprometheus\b|\bdatadog\b,0
+mobile_dev,4.A.3.b.1,Coding,Apple iOS;Google Android,\biOS\b|\bAndroid\b|\bKotlin\b,1
+networking,4.A.3.b.1,Coding,Border Gateway Protocol BGP,\bbgp\b|\bospf\b|\btcp/ip\b|\bnetwork protocols\b|\brouting and switching\b,0
+it_service_mgmt,4.A.3.b.1,Coding,ServiceNow,\bservicenow\b|\bitil\b|\bhelp ?desk\b,0
+cybersecurity,4.A.3.b.1;4.A.2.a.3,Coding,,\bcyber ?security\b|information security|\binfosec\b|security engineer|penetration test(?:ing|er)?\b(?! of)|\bsiem\b|threat detection|security incident|\bsoc ?2\b|\bnist\b|vulnerability management,0
+sql,4.A.3.b.1;4.A.2.a.4,Data analysis,Structured query language SQL;Microsoft SQL Server;MySQL;PostgreSQL;Oracle PL/SQL;Transact-SQL;Oracle SQL Developer,\bsql\b|\bpostgres(?:ql)?\b|\bmysql\b|\bt-sql\b|\bpl/sql\b|transact-sql,0
+databases_other,4.A.3.b.1;4.A.2.a.4,Data analysis,NoSQL;MongoDB;Apache Cassandra;Redis;Elasticsearch;Oracle Database;Teradata Database;IBM DB2;Microsoft Access,\bnosql\b|\bmongodb\b|\bcassandra\b|\bredis\b|\belasticsearch\b|oracle database|\bteradata\b|\bdb2\b|microsoft access|\bms access\b,0
+data_warehouse,4.A.3.b.1;4.A.2.a.4,Data analysis,Amazon Redshift;Snowflake,\bredshift\b|\bsnowflake\b|\bbigquery\b,0
+etl_tools,4.A.3.b.1;4.A.2.a.4,Data analysis,Microsoft SQL Server Integration Services SSIS;Informatica software;Alteryx software,\bssis\b|\binformatica\b|\balteryx\b|\betl\b|\bdbt\b,0
+excel,4.A.3.b.1;4.A.2.a.2,Data analysis,Microsoft Excel;Google Sheets,\bExcel\b(?!\s+(?:in|at|as|under|within|when)\b)|\b[Ss]preadsheets?\b|Google Sheets,1
+tableau_powerbi,4.A.3.b.1;4.A.2.a.4,Data analysis,Tableau;Microsoft Power BI;Google Looker Analytics;Microsoft SQL Server Reporting Services SSRS,\btableau\b|power ?bi\b|\blooker\b|\bssrs\b|\bqlik\b,0
+stata_sas_spss,4.A.3.b.1;4.A.2.a.4,Data analysis,SAS;IBM SPSS Statistics,\bstata\b|\bSAS\b|\bspss\b,0
+matlab,4.A.3.b.1;4.A.2.a.4,Data analysis,The MathWorks MATLAB,\bmatlab\b|\bsimulink\b,0
+gis,4.A.3.b.1;4.A.2.a.4,Data analysis,ESRI ArcGIS software,\barcgis\b|\besri\b|\bgis\b|\bqgis\b,0
+web_analytics,4.A.3.b.1;4.A.2.a.4,Data analysis,Google Analytics,google analytics|\bga4\b|\bamplitude\b|\bmixpanel\b,0
+data_analysis,4.A.2.a.4,Data analysis,,data analy(?:sis|tics)|\banalytics\b|analyz(?:e|ing) data,0
+statistics,4.A.2.a.4,Data analysis,,\bstatistic(?:s|al)\b|econometric|regression|\ba/b test,0
+machine_learning,4.A.3.b.1;4.A.2.a.4,AI and machine learning,,machine learning|\bml\b|deep learning,0
+ml_frameworks,4.A.3.b.1;4.A.2.a.4,AI and machine learning,TensorFlow;PyTorch,tensorflow|pytorch|scikit-learn|\bkeras\b,0
+generative_ai,4.A.3.b.1;4.A.2.a.4,AI and machine learning,,generative ai|\bgenai\b|\bllms?\b|large language model|\bprompt engineering\b|\bagentic\b,0
+office_suite,4.A.3.b.1;4.A.4.c.1,Administrative,Microsoft Office software;Microsoft Word;Microsoft PowerPoint;Google Docs;Google Workspace software,microsoft office|\bms office\b|microsoft 365|office 365|microsoft word|\bms word\b|\bpowerpoint\b|google (?:docs|workspace|suite|slides)|\bg ?suite\b,0
+erp_systems,4.A.3.b.1;4.A.4.c.1,Administrative,SAP software;SAP ERP;Oracle PeopleSoft;Workday software,(?<!program \()\bSAP\b(?! (?:program|access|eligib|clearance))|\bPeopleSoft\b|\bWorkday\b(?! (?:schedule|hours))|\bNetSuite\b|\bOracle (?:ERP|EBS|Fusion|Financials)\b,1
+accounting_software,4.A.3.b.1;4.A.4.c.1,Administrative,Intuit QuickBooks;SAP Concur;Intuit TurboTax,quickbooks|\bconcur\b|turbotax|\bxero\b,0
+pm_software,4.A.3.b.1;4.A.2.b.6,Administrative,Microsoft Project;Oracle Primavera Enterprise Project Portfolio Management;Atlassian JIRA;Atlassian Confluence;Asana;Microsoft Team Foundation Server,microsoft project|\bms project\b|primavera|\bjira\b|\bconfluence\b|\basana\b|\bsmartsheet\b,0
+document_tools,4.A.3.b.1;4.A.3.b.6,Administrative,Microsoft SharePoint;Adobe Acrobat;Microsoft Visio,sharepoint|adobe acrobat|\bvisio\b|\bdocusign\b,0
+hr_payroll_systems,4.A.3.b.1;4.A.4.c.1,Administrative,Kronos Workforce Timekeeper;Yardi software;Procore software,\bkronos\b|\bukg\b|\byardi\b|\bprocore\b|\bADP (?:Workforce|payroll|Vantage|SmartCompliance)\b,0
+accounting,4.A.2.a.2;4.A.4.c.3,Administrative,,\bgaap\b|\bcpa\b|accounts (?:payable|receivable)|reconciliation|bookkeeping,0
+scheduling,4.A.2.b.5,Administrative,,\bscheduling\b|calendar management|manag(?:e|ing) calendars,0
+data_entry_records,4.A.3.b.6;4.A.2.a.2,Administrative,,data entry|record[- ]keeping|maintain(?:ing)? (?:accurate )?records,0
+office_admin,4.A.4.c.1,Administrative,,administrative support|office management|front desk|\breceptionist\b|clerical,0
+writing_general,4.A.3.b.6;4.A.4.a.1,Writing,,(?:excellent|strong|exceptional|superior|outstanding) writ|writing skills|written communication,0
+technical_writing,4.A.3.b.6;4.A.4.a.1,Writing,,technical writ|user guides?|standard operating procedures|\bSOPs?\b|technical documentation,0
+grant_proposal_writing,4.A.3.b.6;4.A.4.a.1,Writing,,grant writ|grant proposals?|proposal writ|\bRFP responses?\b,0
+content_copywriting,4.A.3.b.6;4.A.2.b.2,Writing,WordPress,copywrit|content writ|content creation|copy ?edit|\beditorial\b|\bAP style\b|\bwordpress\b,0
+report_policy_writing,4.A.3.b.6;4.A.4.a.1,Writing,,report writ|writ(?:e|ing) (?:reports|briefs|memos)|policy (?:memos?|briefs?)|white papers?,0
+communication,4.A.4.a.2;4.A.4.a.3,Communication,,communication skills|written and verbal|verbal and written|oral and written|written and oral,0
+presentation_skills,4.A.4.a.2;4.A.4.a.3,Communication,,presentation skills|public speaking|present(?:ing)? (?:findings|results|recommendations) to|present to (?:senior|executive|leadership|stakeholders|clients),0
+stakeholder_engagement,4.A.4.a.2;4.A.4.a.4,Communication,,stakeholder (?:management|engagement|communication)|cross-functional (?:communication|collaboration),0
+social_media,4.A.4.a.3;4.A.4.a.6,Communication,Facebook;TikTok,social media (?:marketing|strategy|content|channels?|campaigns?|management|platforms?|presence)|(?:content|campaigns?|posts) (?:for|on|across) social\b|\bTikTok\b|\bInstagram\b(?! -)|\bFacebook (?:ads|advertising)\b,0
+bilingual_spanish,4.A.4.a.3,Communication,,\bbilingual\b|\bspanish\b,0
+customer_service,4.A.4.a.8;4.A.4.a.4,Interpersonal,,customer service|customer support|guest experience|client service,0
+relationship_building,4.A.4.a.4,Interpersonal,,relationship[- ]building|build(?:ing)? (?:strong |trusted |lasting |long-term )?relationships|interpersonal skills|\bempath,0
+teamwork,4.A.4.a.4;4.A.4.b.2,Interpersonal,,\bteam player\b|\bteamwork\b|collaborative (?:team|environment|spirit|mindset),0
+leadership,4.A.4.b.4;4.A.4.b.1,Leadership and management,,"leadership (?:skills|experience|abilities|qualities)|team leadership|people (?:management|leader)|manag(?:e|ing) (?:a )?teams?\b|direct reports|lead(?:ing)? (?:and develop\w* )?a team|lead, mentor",0
+strategy_planning,4.A.2.b.4,Leadership and management,,strategic planning|business strategy|go-to-market strategy|develop(?:ing)? (?:and execut\w+ )?(?:the )?strategy,0
+budgeting,4.A.4.c.3,Leadership and management,,\bbudget(?:ing| management| planning| ownership)\b|\bP&L\b|profit and loss,0
+project_management,4.A.4.b.1;4.A.2.b.6,Leadership and management,,project management|\bPMP\b(?!/PG)|program management,0
+agile,4.A.4.b.1;4.A.2.b.6,Leadership and management,,\bagile\b|\bscrum\b|\bkanban\b,0
+teaching,4.A.4.b.3,Teaching and training,,lesson plan|\bcurricul|\bpedagog|classroom|instructional design|\btutor|teaching experience|teach(?:ing)? (?:students|courses|classes),0
+training_mentoring,4.A.4.b.5;4.A.4.b.3,Teaching and training,,train(?:ing)? (?:new )?(?:employees|staff|team members|new hires|associates)|onboard(?:ing)? new|\bmentor(?:ing|ship)?\b|coach(?:ing)? (?:and develop\w* )?(?:team|employees|staff|others),0
+salesforce_crm,4.A.3.b.1;4.A.4.a.6,Sales and persuasion,Salesforce software;HubSpot software;Marketo Marketing Automation,\bsalesforce\b|\bcrm\b|\bhubspot\b|\bmarketo\b|\bpardot\b,0
+sales,4.A.4.a.6,Sales and persuasion,,\bquota\b|business development|pipeline generation|sales experience|\baccount executive\b|closing deals|\bb2b sales\b|\b(?:sdr|bdr)\b|sales cycle|prospecting,0
+negotiation,4.A.4.a.7,Sales and persuasion,,\bnegotiat,0
+account_management,4.A.4.a.6;4.A.4.a.4,Sales and persuasion,,account management|client retention|\bupsell|\brenewals?\b,0
+marketing,4.A.4.a.6;4.A.2.b.2,Sales and persuasion,,digital marketing|\bseo\b|\bsem\b|marketing campaigns?|brand (?:strategy|marketing)|demand generation|growth marketing|marketing automation,0
+clinical_license,4.A.4.a.5,Clinical and care,,\b(?:RN|LPN|NP|LCSW|LPC|LMFT|PMHNP)\b|[Rr]egistered [Nn]urse|[Bb]oard[- ][Cc]ertified|[Ll]icensed [Cc]linical,1
+ehr_systems,4.A.3.b.1;4.A.3.b.6,Clinical and care,Epic Systems;MEDITECH software;eClinicalWorks EHR software;Henry Schein Dentrix,\bEpic\b(?! Games)|\bMEDITECH\b|eClinicalWorks|\bDentrix\b|\bCerner\b|\bEHRs?\b|\bEMR (?:system|software|documentation),1
+patient_care,4.A.4.a.5,Clinical and care,,patient care|direct care|bedside|patient-facing|vital signs|phlebotom|\bCPR\b|\bACLS\b|\bBLS (?:certification|certified),0
+behavioral_health,4.A.4.a.5;4.A.4.b.6,Clinical and care,,behavioral health|mental health(?! (?:&|and) (?:wellness|coaching)| (?:benefits?|programs?|support|resources|days?|coverage|apps?|stipend))|substance use|\bcbt\b|psychotherapy|counseling,0
+legal_practice,4.A.2.a.3;4.A.4.b.6,Legal and compliance,,"legal research|\bwestlaw\b|lexisnexis|case law|\blitigation\b|juris doctor|\bJ\.D\.|admitted to (?:practice|the bar)|bar admission|member (?:in good standing )?of the [A-Za-z ]{0,30}bar",0
+contracts,4.A.2.a.3;4.A.4.a.7,Legal and compliance,,contract (?:negotiation|drafting|review|management)|draft(?:ing)? (?:and negotiat\w+ )?(?:contracts|agreements),0
+regulatory_compliance,4.A.2.a.3,Legal and compliance,,regulatory compliance|compliance (?:program|requirements|framework)|\bsox\b|sarbanes|\bFDA\b|\bFINRA\b|\bITAR\b|\bGDPR\b|\bCCPA\b|\bHIPAA\b,0
+policy_analysis,4.A.2.a.4;4.A.4.a.1,Legal and compliance,,policy analysis|public policy|\blegislat|government relations|regulatory affairs|policy research,0
+cad_engineering,4.A.3.b.2;4.A.3.b.1,Engineering and design,Autodesk AutoCAD;Autodesk AutoCAD Civil 3D;Dassault Systemes SolidWorks;Bentley MicroStation;Autodesk Revit;Trimble SketchUp Pro,\bCAD\b(?!\s?\$)|solidworks|autocad|\bgd&t\b|\brevit\b|microstation|sketchup|\bcatia\b|\bcreo\b,0
+engineering_analysis,4.A.3.b.2;4.A.2.a.4,Engineering and design,,finite element|\bfea\b|\bcfd\b|tolerance analysis|\bdfm\b|pcb design|requirements (?:definition|management|traceability),0
+design_figma,4.A.2.b.2;4.A.3.b.1,Engineering and design,Figma,\bfigma\b|\bux\b|user experience,0
+adobe_creative,4.A.2.b.2;4.A.3.b.1,Engineering and design,Adobe Photoshop;Adobe Illustrator;Adobe InDesign;Adobe After Effects;Adobe Creative Cloud software;Canva,photoshop|adobe illustrator|indesign|after effects|adobe creative|creative cloud|\bcanva\b|premiere pro,0
+lean_six_sigma,4.A.2.b.6;4.A.1.b.2,Engineering and design,,six sigma|lean manufacturing|\bkaizen\b,0
+electrical_trade,4.A.3.b.5,Trades and equipment,,\belectrician\b|journeyman|\bNEC\b|high voltage|low voltage|\bwiring\b,0
+hvac_plumbing,4.A.3.b.4,Trades and equipment,,\bhvac\b|plumb|refrigeration|pipefitt,0
+welding_machining,4.A.3.a.3,Trades and equipment,,\bweld|\bcnc\b|machining|\bmachinist,0
+maintenance_repair,4.A.3.b.4,Trades and equipment,,preventi?ve maintenance|equipment maintenance|repair and maintain|maintain and repair|troubleshoot(?:ing)? (?:and repair\w* )?(?:equipment|machinery|mechanical),0
+osha_safety,4.A.2.a.3,Trades and equipment,,\bosha\b|\bppe\b|lockout|tagout|\bloto\b,0
+hand_power_tools,4.A.3.a.1,Trades and equipment,,hand tools|power tools,0
+cdl_driving,4.A.3.a.4,Materials moving and driving,,\bcdl\b|commercial driver|valid driver.s license,0
+warehouse_handling,4.A.3.a.2;4.A.3.a.4,Materials moving and driving,,forklift|pallet jack|\bwarehouse\b|order picking|pick(?:ing)? and pack|lift (?:up to )?\d+ ?(?:lbs|pounds)|loading (?:and|&) unloading,0
+security_clearance,,,,security clearance|\bclearance\b|\bts/sci\b|\bsecret clearance\b,0
+food_safety,4.A.2.a.3,,,servsafe|food handler|food safety,0

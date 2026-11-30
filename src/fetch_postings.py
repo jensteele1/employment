@@ -11,7 +11,8 @@ WHAT THIS DOES (the big picture)
        No login or API key is needed.
     3. Puts the three vendors' different formats into ONE common layout
        (one row per posting, same column names for everyone).
-    4. Keeps U.S. postings only, tags skills from the description text,
+    4. Keeps U.S. postings only, tags skills from the description text
+       (after dropping benefits, pay and equal-opportunity boilerplate),
        then THROWS AWAY the description text (see "Why no descriptions").
     5. Saves the result as data/snapshots/YYYY-MM-DD.csv, plus a fetch log
        saying whether each employer's board was reached successfully.
@@ -49,7 +50,7 @@ from pathlib import Path
 
 import requests
 
-from skills import html_to_text, load_skills, tag_skills
+from skills import common_blocks, drop_common, job_blocks, load_skills, tag_skills
 
 # ---------------------------------------------------------------------------
 # Settings
@@ -174,7 +175,7 @@ def normalize_greenhouse(data):
             "salary_min": "", "salary_max": "",   # Greenhouse has no structured pay field
             "url": j.get("absolute_url", ""),
             "is_us": looks_us(location, offices),
-            "text": html_to_text(j.get("content", "")),
+            "blocks": job_blocks(j.get("content", "")),
         })
     return rows
 
@@ -187,10 +188,12 @@ def normalize_lever(data):
         all_locs = "; ".join(cat.get("allLocations") or [])
         pay = j.get("salaryRange") or {}
         yearly = pay.get("interval", "").startswith("per-year") and pay.get("currency") == "USD"
-        text = " ".join(filter(None, [
-            j.get("descriptionPlain"), j.get("additionalPlain"),
-            " ".join(html_to_text(l.get("content", "")) for l in j.get("lists", [])),
-        ]))
+        # Lever splits an ad into a description, titled lists ("What you'll
+        # do", "Benefits", ...) and closing text; boilerplate parts are dropped.
+        blocks = job_blocks(j.get("description") or j.get("descriptionPlain", ""))
+        for l in j.get("lists", []):
+            blocks += job_blocks(l.get("content", ""), heading=l.get("text", ""))
+        blocks += job_blocks(j.get("additional") or j.get("additionalPlain", ""))
         rows.append({
             "job_id": j["id"],
             "title": j.get("text", ""),
@@ -202,7 +205,7 @@ def normalize_lever(data):
             "salary_max": pay.get("max", "") if yearly else "",
             "url": j.get("hostedUrl", ""),
             "is_us": j.get("country") == "US" or looks_us(location, all_locs),
-            "text": text,
+            "blocks": blocks,
         })
     return rows
 
@@ -230,7 +233,7 @@ def normalize_ashby(data):
             "salary_min": smin, "salary_max": smax,
             "url": j.get("jobUrl", ""),
             "is_us": looks_us(country, j.get("location", ""), secondary),
-            "text": j.get("descriptionPlain") or html_to_text(j.get("descriptionHtml", "")),
+            "blocks": job_blocks(j.get("descriptionHtml") or j.get("descriptionPlain", "")),
         })
     return rows
 
@@ -264,10 +267,13 @@ def main():
             raw = get_json(emp["ats"], emp["slug"], args.fixtures)
             postings = NORMALIZERS[emp["ats"]](raw)
             n_all = len(postings)
+            # company blurbs repeated across this employer's different jobs
+            common = common_blocks([(p["title"], p["blocks"]) for p in postings])
             for p in postings:
+                blocks = p.pop("blocks")
                 if not p.pop("is_us"):
                     continue                        # keep U.S. postings only
-                found = tag_skills(p.pop("text"), skills)   # tag, then drop text
+                found = tag_skills(drop_common(blocks, common), skills)  # tag, then drop text
                 p.update({
                     "snapshot_date": args.date,
                     "naics2": emp["naics2"], "sector": emp["sector"],

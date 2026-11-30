@@ -10,12 +10,19 @@ Charts and tables publish to GitHub Pages from `docs/`.
 ```
 config/
   employers.csv        the employer sample: sector (NAICS), ATS, board slug
-  skills.csv           skills dictionary: one regex per skill (edit freely)
+  skill_taxonomy.csv   skills dictionary: one regex per skill, its family, and the
+                       O*NET hot technologies it covers (edit freely)
+  family_gwa.csv       skill family -> O*NET Generalized Work Activities
+  skills.csv           older dictionary, used only if skill_taxonomy.csv is missing
+  title_overrides.csv  hand fixes for job title -> O*NET occupation matches
+  onet/                O*NET 31.0 files (download with src/get_onet.py; CC BY 4.0)
 src/
   fetch_postings.py    weekly: pull every board, keep U.S. postings, tag skills,
                        save data/snapshots/YYYY-MM-DD.csv (no description text)
   build_monthly.py     stack snapshots -> data/monthly/posting_months.csv
   skills.py            skill-tagging helpers used by fetch_postings.py
+  get_onet.py          one-time: download O*NET 31.0 files to config/onet/
+  classify_titles.py   job title -> O*NET-SOC occupation (used by build_monthly.py)
 analysis/
   01_monthly_trends.do Stata: sector index, skill shares, pay; exports to docs/
 data/
@@ -50,6 +57,12 @@ python fetch_postings.py --fixtures ../tests/fixtures \
 1. GitHub Actions takes a snapshot every Monday and commits it.
 2. Early each month: `git pull`, run the .do file, `git push` the new charts.
 3. Write the Substack post from `docs/data/*.csv` and the charts.
+
+## Attribution
+
+Occupation data: O*NET 31.0 Database by the U.S. Department of Labor,
+Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0
+license. O*NET is a trademark of USDOL/ETA.
 
 ## Caveats
 

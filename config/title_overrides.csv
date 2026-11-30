@@ -1,0 +1,17 @@
+# Manual title -> O*NET-SOC fixes. Applied BEFORE the automatic match.
+# pattern = a regular expression searched in the raw posting title (case ignored)
+# onet_soc = O*NET-SOC 2019 code. First matching row wins, so put specific rows first.
+# Add a row whenever a recurring title is matched wrongly; note why.
+pattern,onet_soc,why
+"\btechnical program manager\b|\bTPM\b",15-1299.09,TPMs run technology programs (IT Project Managers)
+"\bproduct owner\b",15-1299.09,Product owners sit with IT project managers; O*NET lists 'Owner' only under Urologists
+"\b(product|ux|ui|interaction|visual) designer\b",15-1255.00,Tech product designers design digital interfaces; O*NET ties to Fashion/Industrial designers
+"\bbusiness development (manager|director|lead|representative)\b",11-2022.00,O*NET lists Business Development Manager only under Wind Energy Development Managers
+"\b(account|sales) executive\b",41-3091.00,SaaS/services account executives sell services; O*NET ties Account Executive to Advertising managers
+"\bsales development rep",41-3091.00,SDRs prospect for services sales
+"\brestaurant (general )?manager\b|\bassistant restaurant manager\b|\bkitchen manager\b",11-9051.00,Restaurant managers are Food Service Managers
+"\bchief of staff\b",11-1021.00,Chief of staff coordinates operations for an executive
+"\bchief engineer\b",11-9041.00,Chief engineers manage engineering work
+"^(senior )?operations associate\b",53-7065.00,Gopuff/DashMart micro-fulfillment staff pick and stock orders
+"\bshift lead\b|\bshift supervisor\b",41-1011.00,DashMart/store shift leads supervise retail workers
+"\bpsychiatrist\b",29-1223.00,Psychiatrists

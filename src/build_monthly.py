@@ -9,9 +9,14 @@ WHAT THIS DOES
     3. Marks whether the posting was NEW that month, using the employer's own
        "first published" date when available.
     4. Spreads the semicolon list of skills into 0/1 indicator columns,
-       one per skill (skill_python, skill_sql, ...).
+       one per skill (skill_python, skill_sql, ...), plus one per skill
+       family (fam_coding, fam_writing, fam_teaching, ...).
        (Stata analogy: a loop of -gen skill_x = strpos(skills, "x") > 0-.)
-    5. Writes:
+    5. Gives each posting an O*NET occupation from its title
+       (src/classify_titles.py): onet_soc, onet_title, soc2, soc2_name,
+       soc_score (match confidence, 0-1), soc_margin, soc_method.
+       Skipped with a warning if the O*NET files are not in config/onet/.
+    6. Writes:
          data/monthly/posting_months.csv   posting x month panel (main file)
          data/monthly/employer_months.csv  employer x month: was the board
                                            reached, and how many postings
@@ -25,7 +30,12 @@ from pathlib import Path
 
 import pandas as pd
 
-from skills import load_skills
+from skills import load_families, load_skills
+
+try:                                   # needs scikit-learn and config/onet/
+    from classify_titles import ONET, TitleMatcher
+except ImportError:
+    TitleMatcher = None
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT_DIR = ROOT / "data" / "snapshots"
@@ -67,14 +77,35 @@ def main():
     start = pm["posted_date"].where(pm["posted_date"] != "", pm["first_seen"])
     pm["new_this_month"] = (start.str[:7] == pm["month"]).astype(int)
 
-    # ---- 4. Skill indicator columns -------------------------------------------
+    # ---- 4. Skill and skill-family indicator columns --------------------------
     skill_names = [name for name, _ in load_skills()]
-    skill_sets = pm["skills"].str.split(";")
-    for s in skill_names:
-        pm[f"skill_{s}"] = skill_sets.apply(lambda lst, s=s: int(s in lst))
-    pm = pm.drop(columns="skills")
+    skill_sets = pm["skills"].str.split(";").apply(set)
+    dummies = pd.DataFrame({f"skill_{s}": skill_sets.apply(lambda st, s=s: int(s in st))
+                            for s in skill_names}, index=pm.index)
+    # A posting asks for a FAMILY (e.g. fam_writing) if it asks for any skill
+    # in that family. Families and their variable names: config/family_gwa.csv
+    # (Stata analogy: egen fam_writing = rowmax(skill_technical_writing ...)).
+    families = load_families()
+    fam_file = ROOT / "config" / "family_gwa.csv"
+    if families and fam_file.exists():
+        fam_var = (pd.read_csv(fam_file).drop_duplicates("family")
+                     .set_index("family")["family_var"])
+        for fam, var in fam_var.items():
+            members = [f"skill_{s}" for s, f in families.items()
+                       if f == fam and f"skill_{s}" in dummies]
+            dummies[var] = dummies[members].max(axis=1) if members else 0
+    pm = pd.concat([pm.drop(columns="skills"), dummies], axis=1)
 
-    # ---- 5. Employer x month coverage file ------------------------------------
+    # ---- 5. Occupation from job title -------------------------------------------
+    if TitleMatcher is not None and (ONET / "occupation_data.csv").exists():
+        soc = TitleMatcher().classify(pm["title"])
+        soc = soc.drop(columns=["title_clean", "matched_ref"])
+        pm = pm.merge(soc, on="title", how="left")   # like Stata: merge m:1 title
+    else:
+        print("WARNING: O*NET files or scikit-learn missing; no occupation columns. "
+              "Run: python src/get_onet.py")
+
+    # ---- 6. Employer x month coverage file ------------------------------------
     log = pd.read_csv(SNAPSHOT_DIR / "fetch_log.csv", keep_default_na=False)
     log["month"] = log["snapshot_date"].str[:7]
     log["ok"] = (log["status"] == "ok").astype(int)
