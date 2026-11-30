@@ -10,9 +10,12 @@ Charts and tables publish to GitHub Pages from `docs/`.
 ```
 config/
   employers.csv        the employer sample: sector (NAICS), ATS, board slug
-  skill_taxonomy.csv   skills dictionary: one regex per skill, its family, and the
-                       O*NET hot technologies it covers (edit freely)
-  family_gwa.csv       skill family -> O*NET Generalized Work Activities
+  skill_taxonomy.csv   skills dictionary: one regex per skill, its family, its
+                       O*NET work activities (GWAs), and the O*NET hot
+                       technologies it covers (edit freely)
+  family_gwa.csv       20 skill families -> O*NET work activities (41 GWAs),
+                       their 9 intermediate categories and 4 top groups
+  gwa_hierarchy.csv    the 41 GWAs with their 9 categories, 4 groups, and families
   skills.csv           older dictionary, used only if skill_taxonomy.csv is missing
   title_overrides.csv  hand fixes for job title -> O*NET occupation matches
   onet/                O*NET 31.0 files (download with src/get_onet.py; CC BY 4.0)

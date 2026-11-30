@@ -1,0 +1,47 @@
+family_no,family,family_var,heading,gwa_id,gwa_name,cat9_id,cat9_name,group4_id,group4_name
+1,Research and analysis,fam_research,Information and thinking,4.A.1.a.1,Getting Information,4.A.1.a,Looking for and Receiving Job-Related Information,4.A.1,Information Input
+1,Research and analysis,fam_research,Information and thinking,4.A.1.b.1,"Identifying Objects, Actions, and Events",4.A.1.b,Identifying and Evaluating Job-Relevant Information,4.A.1,Information Input
+1,Research and analysis,fam_research,Information and thinking,4.A.2.a.4,Analyzing Data or Information,4.A.2.a,Information and Data Processing,4.A.2,Mental Processes
+1,Research and analysis,fam_research,Information and thinking,4.A.2.b.1,Making Decisions and Solving Problems,4.A.2.b,Reasoning and Decision Making,4.A.2,Mental Processes
+1,Research and analysis,fam_research,Information and thinking,4.A.2.b.3,Updating and Using Relevant Knowledge,4.A.2.b,Reasoning and Decision Making,4.A.2,Mental Processes
+2,"Math, statistics and data",fam_quant,Information and thinking,4.A.2.a.4,Analyzing Data or Information,4.A.2.a,Information and Data Processing,4.A.2,Mental Processes
+2,"Math, statistics and data",fam_quant,Information and thinking,4.A.2.a.2,Processing Information,4.A.2.a,Information and Data Processing,4.A.2,Mental Processes
+2,"Math, statistics and data",fam_quant,Information and thinking,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",4.A.1.b,Identifying and Evaluating Job-Relevant Information,4.A.1,Information Input
+3,General computer and office software,fam_computer,Digital,4.A.3.b.1,Working with Computers,4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+4,Specialized software and coding,fam_software,Digital,4.A.3.b.1,Working with Computers,4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+5,AI tools,fam_ai,Digital,4.A.3.b.1,Working with Computers,4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+6,Writing,fam_writing,Working with people,4.A.4.a.1,Interpreting the Meaning of Information for Others,4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+6,Writing,fam_writing,Working with people,4.A.3.b.6,Documenting/Recording Information,4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+7,Speaking and communication,fam_communication,Working with people,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+7,Speaking and communication,fam_communication,Working with people,4.A.4.a.3,Communicating with People Outside the Organization,4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+8,Customer and client service,fam_service,Working with people,4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+8,Customer and client service,fam_service,Working with people,4.A.4.a.8,Performing for or Working Directly with the Public,4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+8,Customer and client service,fam_service,Working with people,4.A.4.b.6,Providing Consultation and Advice to Others,4.A.4.b,"Coordinating, Developing, Managing, and Advising",4.A.4,Interacting With Others
+9,"Sales, persuasion and negotiation",fam_sales,Working with people,4.A.4.a.6,Selling or Influencing Others,4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+9,"Sales, persuasion and negotiation",fam_sales,Working with people,4.A.4.a.7,Resolving Conflicts and Negotiating with Others,4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+10,Care and counseling,fam_care,Working with people,4.A.4.a.5,Assisting and Caring for Others,4.A.4.a,Communicating and Interacting,4.A.4,Interacting With Others
+11,Teaching and training,fam_teaching,Working with people,4.A.4.b.3,Training and Teaching Others,4.A.4.b,"Coordinating, Developing, Managing, and Advising",4.A.4,Interacting With Others
+11,Teaching and training,fam_teaching,Working with people,4.A.4.b.5,Coaching and Developing Others,4.A.4.b,"Coordinating, Developing, Managing, and Advising",4.A.4,Interacting With Others
+12,People management and leadership,fam_people_mgmt,Managing and administering,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",4.A.4.b,"Coordinating, Developing, Managing, and Advising",4.A.4,Interacting With Others
+12,People management and leadership,fam_people_mgmt,Managing and administering,4.A.4.b.2,Developing and Building Teams,4.A.4.b,"Coordinating, Developing, Managing, and Advising",4.A.4,Interacting With Others
+12,People management and leadership,fam_people_mgmt,Managing and administering,4.A.4.c.2,Staffing Organizational Units,4.A.4.c,Administering,4.A.4,Interacting With Others
+13,Project management and planning,fam_planning,Managing and administering,4.A.2.b.4,Developing Objectives and Strategies,4.A.2.b,Reasoning and Decision Making,4.A.2,Mental Processes
+13,Project management and planning,fam_planning,Managing and administering,4.A.2.b.5,Scheduling Work and Activities,4.A.2.b,Reasoning and Decision Making,4.A.2,Mental Processes
+13,Project management and planning,fam_planning,Managing and administering,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",4.A.2.b,Reasoning and Decision Making,4.A.2,Mental Processes
+13,Project management and planning,fam_planning,Managing and administering,4.A.4.b.1,Coordinating the Work and Activities of Others,4.A.4.b,"Coordinating, Developing, Managing, and Advising",4.A.4,Interacting With Others
+14,Finance and budgeting,fam_finance,Managing and administering,4.A.4.c.3,Monitoring and Controlling Resources,4.A.4.c,Administering,4.A.4,Interacting With Others
+15,Administration and records,fam_admin,Managing and administering,4.A.4.c.1,Performing Administrative Activities,4.A.4.c,Administering,4.A.4,Interacting With Others
+15,Administration and records,fam_admin,Managing and administering,4.A.3.b.6,Documenting/Recording Information,4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+16,"Compliance, safety and quality",fam_compliance,Managing and administering,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,4.A.2.a,Information and Data Processing,4.A.2,Mental Processes
+16,"Compliance, safety and quality",fam_compliance,Managing and administering,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",4.A.1.b,Identifying and Evaluating Job-Relevant Information,4.A.1,Information Input
+16,"Compliance, safety and quality",fam_compliance,Managing and administering,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",4.A.1.a,Looking for and Receiving Job-Related Information,4.A.1,Information Input
+16,"Compliance, safety and quality",fam_compliance,Managing and administering,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",4.A.2.a,Information and Data Processing,4.A.2,Mental Processes
+17,Engineering and technical design,fam_design,Physical and technical work,4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+17,Engineering and technical design,fam_design,Physical and technical work,4.A.2.b.2,Thinking Creatively,4.A.2.b,Reasoning and Decision Making,4.A.2,Mental Processes
+18,"Equipment, installation and repair",fam_equipment,Physical and technical work,4.A.3.a.3,Controlling Machines and Processes,4.A.3.a,Performing Physical and Manual Work Activities,4.A.3,Work Output
+18,"Equipment, installation and repair",fam_equipment,Physical and technical work,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+18,"Equipment, installation and repair",fam_equipment,Physical and technical work,4.A.3.b.5,Repairing and Maintaining Electronic Equipment,4.A.3.b,Performing Complex and Technical Activities,4.A.3,Work Output
+19,Physical handling and transportation,fam_physical,Physical and technical work,4.A.3.a.1,Performing General Physical Activities,4.A.3.a,Performing Physical and Manual Work Activities,4.A.3,Work Output
+19,Physical handling and transportation,fam_physical,Physical and technical work,4.A.3.a.2,Handling and Moving Objects,4.A.3.a,Performing Physical and Manual Work Activities,4.A.3,Work Output
+19,Physical handling and transportation,fam_physical,Physical and technical work,4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",4.A.3.a,Performing Physical and Manual Work Activities,4.A.3,Work Output
+20,Character and work habits,fam_character,Work habits,,,,,,
