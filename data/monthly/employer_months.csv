@@ -1,40 +1,79 @@
 employer,ats,slug,month,n_fetches,n_ok,max_postings_us
 Airbnb,greenhouse,airbnb,2026-11,2,2,97
+Airbnb,greenhouse,airbnb,2026-12,1,1,91
 Anduril,greenhouse,andurilindustries,2026-11,2,2,2470
+Anduril,greenhouse,andurilindustries,2026-12,1,1,2478
 Arcadia,lever,arcadia,2026-11,2,2,14
+Arcadia,lever,arcadia,2026-12,1,1,13
 Axon,greenhouse,axon,2026-11,2,2,376
+Axon,greenhouse,axon,2026-12,1,1,377
 Chime,greenhouse,chime,2026-11,2,2,76
+Chime,greenhouse,chime,2026-12,1,1,78
 Coursera,greenhouse,coursera,2026-11,2,2,11
+Coursera,greenhouse,coursera,2026-12,1,1,10
 Datadog,greenhouse,datadog,2026-11,2,2,214
+Datadog,greenhouse,datadog,2026-12,1,1,215
 DoorDash,greenhouse,doordashusa,2026-11,2,2,400
+DoorDash,greenhouse,doordashusa,2026-12,1,1,391
 Duolingo,greenhouse,duolingo,2026-11,2,2,44
+Duolingo,greenhouse,duolingo,2026-12,1,1,44
 Everlane,greenhouse,everlane,2026-11,2,2,31
+Everlane,greenhouse,everlane,2026-12,1,1,31
 Everlywell,lever,everlywell,2026-11,2,2,15
+Everlywell,lever,everlywell,2026-12,1,1,16
 Flexport,greenhouse,flexport,2026-11,2,2,84
+Flexport,greenhouse,flexport,2026-12,1,1,85
 Form Energy,ashby,formenergy,2026-11,2,2,211
+Form Energy,ashby,formenergy,2026-12,1,1,205
 Formlabs,greenhouse,formlabs,2026-11,2,2,213
+Formlabs,greenhouse,formlabs,2026-12,1,1,212
 Glossier,greenhouse,glossier,2026-11,2,2,15
+Glossier,greenhouse,glossier,2026-12,1,1,15
 Gopuff,lever,gopuff,2026-11,2,2,706
+Gopuff,lever,gopuff,2026-12,1,1,706
 Handshake,ashby,handshake,2026-11,2,2,53
+Handshake,ashby,handshake,2026-12,1,1,53
 Harry's,greenhouse,harrys,2026-11,2,2,14
+Harry's,greenhouse,harrys,2026-12,1,1,13
 Harvey,ashby,harvey,2026-11,2,2,269
+Harvey,ashby,harvey,2026-12,1,1,266
 Headway,ashby,headway,2026-11,2,2,87
+Headway,ashby,headway,2026-12,1,1,85
 Helion,ashby,helion,2026-11,2,2,64
+Helion,ashby,helion,2026-12,1,1,63
 Khan Academy,greenhouse,khanacademy,2026-11,2,2,5
+Khan Academy,greenhouse,khanacademy,2026-12,1,1,5
 Lyft,greenhouse,lyft,2026-11,2,2,72
+Lyft,greenhouse,lyft,2026-12,1,1,71
 Notion,ashby,notion,2026-11,2,2,86
+Notion,ashby,notion,2026-12,1,1,88
 Oscar Health,greenhouse,oscar,2026-11,2,2,178
+Oscar Health,greenhouse,oscar,2026-12,1,1,181
 Palantir,lever,palantir,2026-11,2,2,239
+Palantir,lever,palantir,2026-12,1,1,234
 Ramp,ashby,ramp,2026-11,2,2,169
+Ramp,ashby,ramp,2026-12,1,1,168
 Reddit,greenhouse,reddit,2026-11,2,2,132
+Reddit,greenhouse,reddit,2026-12,1,1,133
 Robinhood,greenhouse,robinhood,2026-11,2,2,146
+Robinhood,greenhouse,robinhood,2026-12,1,1,147
 Scale AI,greenhouse,scaleai,2026-11,2,2,124
+Scale AI,greenhouse,scaleai,2026-12,1,1,123
 Skydio,ashby,skydio,2026-11,2,2,163
+Skydio,ashby,skydio,2026-12,1,1,164
 Spotify,lever,spotify,2026-11,2,2,34
+Spotify,lever,spotify,2026-12,1,1,35
 Talkiatry,ashby,talkiatry,2026-11,2,2,182
+Talkiatry,ashby,talkiatry,2026-12,1,1,182
 Talkspace,greenhouse,talkspace,2026-11,2,2,9
+Talkspace,greenhouse,talkspace,2026-12,1,1,9
 The New York Times,greenhouse,thenewyorktimes,2026-11,2,2,113
+The New York Times,greenhouse,thenewyorktimes,2026-12,1,1,115
 Wealthfront,lever,wealthfront,2026-11,2,2,19
+Wealthfront,lever,wealthfront,2026-12,1,1,19
 Zocdoc,greenhouse,zocdoc,2026-11,2,2,49
+Zocdoc,greenhouse,zocdoc,2026-12,1,1,45
 Zoox,lever,zoox,2026-11,2,2,244
+Zoox,lever,zoox,2026-12,1,1,243
 sweetgreen,greenhouse,sweetgreen,2026-11,2,2,70
+sweetgreen,greenhouse,sweetgreen,2026-12,1,1,69

@@ -77,3 +77,42 @@ snapshot_date,employer,ats,slug,status,n_postings_all,n_postings_us
 2026-11-29,Handshake,ashby,handshake,ok,69,51
 2026-11-29,Arcadia,lever,arcadia,ok,14,14
 2026-11-29,Helion,ashby,helion,ok,64,64
+2026-12-01,The New York Times,greenhouse,thenewyorktimes,ok,121,115
+2026-12-01,Reddit,greenhouse,reddit,ok,150,133
+2026-12-01,Spotify,lever,spotify,ok,102,35
+2026-12-01,Notion,ashby,notion,ok,177,88
+2026-12-01,Robinhood,greenhouse,robinhood,ok,163,147
+2026-12-01,Chime,greenhouse,chime,ok,78,78
+2026-12-01,Wealthfront,lever,wealthfront,ok,19,19
+2026-12-01,Ramp,ashby,ramp,ok,182,168
+2026-12-01,Oscar Health,greenhouse,oscar,ok,181,181
+2026-12-01,Datadog,greenhouse,datadog,ok,391,215
+2026-12-01,Palantir,lever,palantir,ok,299,234
+2026-12-01,Harvey,ashby,harvey,ok,378,266
+2026-12-01,Scale AI,greenhouse,scaleai,ok,157,123
+2026-12-01,Talkiatry,ashby,talkiatry,ok,182,182
+2026-12-01,Headway,ashby,headway,ok,85,85
+2026-12-01,Zocdoc,greenhouse,zocdoc,ok,58,45
+2026-12-01,Everlywell,lever,everlywell,ok,16,16
+2026-12-01,Talkspace,greenhouse,talkspace,ok,14,9
+2026-12-01,Glossier,greenhouse,glossier,ok,16,15
+2026-12-01,Everlane,greenhouse,everlane,ok,31,31
+2026-12-01,Harry's,greenhouse,harrys,ok,14,13
+2026-12-01,Gopuff,lever,gopuff,ok,747,706
+2026-12-01,Anduril,greenhouse,andurilindustries,ok,2604,2478
+2026-12-01,Formlabs,greenhouse,formlabs,ok,282,212
+2026-12-01,Axon,greenhouse,axon,ok,460,377
+2026-12-01,Form Energy,ashby,formenergy,ok,205,205
+2026-12-01,Skydio,ashby,skydio,ok,187,164
+2026-12-01,Flexport,greenhouse,flexport,ok,210,85
+2026-12-01,Lyft,greenhouse,lyft,ok,142,71
+2026-12-01,DoorDash,greenhouse,doordashusa,ok,392,391
+2026-12-01,Zoox,lever,zoox,ok,245,243
+2026-12-01,sweetgreen,greenhouse,sweetgreen,ok,69,69
+2026-12-01,Airbnb,greenhouse,airbnb,ok,193,91
+2026-12-01,Duolingo,greenhouse,duolingo,ok,54,44
+2026-12-01,Coursera,greenhouse,coursera,ok,36,10
+2026-12-01,Khan Academy,greenhouse,khanacademy,ok,5,5
+2026-12-01,Handshake,ashby,handshake,ok,71,53
+2026-12-01,Arcadia,lever,arcadia,ok,13,13
+2026-12-01,Helion,ashby,helion,ok,63,63
