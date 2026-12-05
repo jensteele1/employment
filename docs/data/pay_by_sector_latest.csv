@@ -1,11 +1,11 @@
 sector_short,n_postings,n_with_pay,n_employers_pay,median_pay,p25_pay,p75_pay,pct_with_pay,suppressed
-Energy,78,62,2,,,,79.5,1
-Health care,342,258,2,,,,75.400002,1
+Energy,76,60,2,,,,78.900002,1
+Health care,337,256,2,,,,76,1
 Education,112,50,1,,,,44.599998,1
-Prof./Technical,846,267,1,,,,31.6,1
-Finance/Insurance,587,161,1,,,,27.4,1
-Transport/Wareh.,800,206,1,,,,25.799999,1
-Manufacturing,3433,94,1,,,,2.7,1
-Information,365,1,1,,,,.30000001,1
-Food/Lodging,167,0,0,,,,0,1
-Retail,766,0,0,,,,0,1
+Prof./Technical,838,263,1,,,,31.4,1
+Finance/Insurance,593,160,1,,,,27,1
+Transport/Wareh.,790,205,1,,,,25.9,1
+Manufacturing,3436,90,1,,,,2.5999999,1
+Information,371,1,1,,,,.30000001,1
+Retail,765,0,0,,,,0,1
+Food/Lodging,160,0,0,,,,0,1
