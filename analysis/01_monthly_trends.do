@@ -43,6 +43,7 @@
 version 15
 clear all
 set more off
+// this is where I pull monthly factors and aggregate them into the monthly report
 
 *--- Where the repository lives on your computer (EDIT THIS LINE) -------------
 global root "C:/Users/steele/OneDrive - american.edu/Documents/GitHub/employment"
@@ -265,11 +266,12 @@ restore
 *==============================================================================
 merge m:1 employer mdate using "$monthly/employer_weights.dta", keepusing(w_e W_s open_e) ///
     keep(match) nogenerate
-gen double pw = W_s * w_e / open_e
+gen double pw = W_s * w_e / open_e // this is the posting weight
 label variable pw "Posting weight (capped employer, sector-weighted)"
 
 save "$monthly/posting_months.dta", replace
 
+// where did I put the weights
 preserve
     * Weighted shares
     collapse (mean) skill_* [pweight = pw], by(mdate)
