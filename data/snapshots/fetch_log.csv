@@ -116,3 +116,42 @@ snapshot_date,employer,ats,slug,status,n_postings_all,n_postings_us
 2026-12-01,Handshake,ashby,handshake,ok,71,53
 2026-12-01,Arcadia,lever,arcadia,ok,13,13
 2026-12-01,Helion,ashby,helion,ok,63,63
+2026-12-08,The New York Times,greenhouse,thenewyorktimes,ok,121,116
+2026-12-08,Reddit,greenhouse,reddit,ok,175,147
+2026-12-08,Spotify,lever,spotify,ok,108,35
+2026-12-08,Notion,ashby,notion,ok,173,89
+2026-12-08,Robinhood,greenhouse,robinhood,ok,177,162
+2026-12-08,Chime,greenhouse,chime,ok,78,78
+2026-12-08,Wealthfront,lever,wealthfront,ok,17,17
+2026-12-08,Ramp,ashby,ramp,ok,185,169
+2026-12-08,Oscar Health,greenhouse,oscar,ok,170,170
+2026-12-08,Datadog,greenhouse,datadog,ok,390,216
+2026-12-08,Palantir,lever,palantir,ok,302,238
+2026-12-08,Harvey,ashby,harvey,ok,357,246
+2026-12-08,Scale AI,greenhouse,scaleai,ok,159,125
+2026-12-08,Talkiatry,ashby,talkiatry,ok,182,182
+2026-12-08,Headway,ashby,headway,ok,79,79
+2026-12-08,Zocdoc,greenhouse,zocdoc,ok,64,52
+2026-12-08,Everlywell,lever,everlywell,ok,14,14
+2026-12-08,Talkspace,greenhouse,talkspace,ok,17,9
+2026-12-08,Glossier,greenhouse,glossier,ok,11,11
+2026-12-08,Everlane,greenhouse,everlane,ok,31,31
+2026-12-08,Harry's,greenhouse,harrys,ok,14,13
+2026-12-08,Gopuff,lever,gopuff,ok,754,714
+2026-12-08,Anduril,greenhouse,andurilindustries,ok,2604,2481
+2026-12-08,Formlabs,greenhouse,formlabs,ok,278,209
+2026-12-08,Axon,greenhouse,axon,ok,470,384
+2026-12-08,Form Energy,ashby,formenergy,ok,186,186
+2026-12-08,Skydio,ashby,skydio,ok,184,162
+2026-12-08,Flexport,greenhouse,flexport,ok,214,95
+2026-12-08,Lyft,greenhouse,lyft,ok,147,74
+2026-12-08,DoorDash,greenhouse,doordashusa,ok,402,401
+2026-12-08,Zoox,lever,zoox,ok,247,245
+2026-12-08,sweetgreen,greenhouse,sweetgreen,ok,63,63
+2026-12-08,Airbnb,greenhouse,airbnb,ok,193,94
+2026-12-08,Duolingo,greenhouse,duolingo,ok,62,50
+2026-12-08,Coursera,greenhouse,coursera,ok,34,7
+2026-12-08,Khan Academy,greenhouse,khanacademy,ok,6,6
+2026-12-08,Handshake,ashby,handshake,ok,66,48
+2026-12-08,Arcadia,lever,arcadia,ok,11,11
+2026-12-08,Helion,ashby,helion,ok,60,60
