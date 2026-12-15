@@ -155,3 +155,42 @@ snapshot_date,employer,ats,slug,status,n_postings_all,n_postings_us
 2026-12-08,Handshake,ashby,handshake,ok,66,48
 2026-12-08,Arcadia,lever,arcadia,ok,11,11
 2026-12-08,Helion,ashby,helion,ok,60,60
+2026-12-15,The New York Times,greenhouse,thenewyorktimes,ok,124,119
+2026-12-15,Reddit,greenhouse,reddit,ok,177,152
+2026-12-15,Spotify,lever,spotify,ok,0,0
+2026-12-15,Notion,ashby,notion,ok,171,90
+2026-12-15,Robinhood,greenhouse,robinhood,ok,187,169
+2026-12-15,Chime,greenhouse,chime,ok,76,76
+2026-12-15,Wealthfront,lever,wealthfront,ok,14,14
+2026-12-15,Ramp,ashby,ramp,ok,187,171
+2026-12-15,Oscar Health,greenhouse,oscar,ok,165,165
+2026-12-15,Datadog,greenhouse,datadog,ok,399,211
+2026-12-15,Palantir,lever,palantir,ok,310,245
+2026-12-15,Harvey,ashby,harvey,ok,339,235
+2026-12-15,Scale AI,greenhouse,scaleai,ok,165,129
+2026-12-15,Talkiatry,ashby,talkiatry,ok,178,178
+2026-12-15,Headway,ashby,headway,ok,72,72
+2026-12-15,Zocdoc,greenhouse,zocdoc,ok,63,50
+2026-12-15,Everlywell,lever,everlywell,ok,15,15
+2026-12-15,Talkspace,greenhouse,talkspace,ok,16,8
+2026-12-15,Glossier,greenhouse,glossier,ok,8,8
+2026-12-15,Everlane,greenhouse,everlane,ok,30,30
+2026-12-15,Harry's,greenhouse,harrys,ok,16,15
+2026-12-15,Gopuff,lever,gopuff,ok,758,719
+2026-12-15,Anduril,greenhouse,andurilindustries,ok,2618,2492
+2026-12-15,Formlabs,greenhouse,formlabs,ok,281,210
+2026-12-15,Axon,greenhouse,axon,ok,468,384
+2026-12-15,Form Energy,ashby,formenergy,ok,177,177
+2026-12-15,Skydio,ashby,skydio,ok,193,169
+2026-12-15,Flexport,greenhouse,flexport,ok,226,107
+2026-12-15,Lyft,greenhouse,lyft,ok,148,77
+2026-12-15,DoorDash,greenhouse,doordashusa,ok,396,396
+2026-12-15,Zoox,lever,zoox,ok,260,258
+2026-12-15,sweetgreen,greenhouse,sweetgreen,ok,61,61
+2026-12-15,Airbnb,greenhouse,airbnb,ok,177,84
+2026-12-15,Duolingo,greenhouse,duolingo,ok,61,50
+2026-12-15,Coursera,greenhouse,coursera,ok,40,9
+2026-12-15,Khan Academy,greenhouse,khanacademy,ok,5,5
+2026-12-15,Handshake,ashby,handshake,ok,65,51
+2026-12-15,Arcadia,lever,arcadia,ok,11,11
+2026-12-15,Helion,ashby,helion,ok,57,57
